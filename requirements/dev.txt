@@ -10,6 +10,7 @@ annotated-types==0.8.0
     # via pydantic
 anyio==4.15.1
     # via
+    #   fastapi
     #   httpx
     #   httpx2
     #   langsmith
@@ -20,9 +21,9 @@ bcrypt==5.0.0
     # via -r api.in
 boolean-py==5.0
     # via license-expression
-boto3==1.43.107
+boto3==1.44.12
     # via -r ingest.in
-botocore==1.43.108
+botocore==1.44.15
     # via
     #   boto3
     #   s3transfer
@@ -55,7 +56,7 @@ distro==1.9.0
     # via langsmith
 dnspython==2.8.0
     # via pymongo
-fastapi==0.142.2
+fastapi==0.165.0
     # via -r api.in
 filelock==3.32.5
     # via cachecontrol
@@ -70,7 +71,7 @@ httpcore2==2.12.0
     # via httpx2
 httptools==0.8.0
     # via uvicorn
-httpx==0.28.1
+httpx==0.29.0
     # via
     #   -r dev.in
     #   langchain-core
@@ -100,7 +101,7 @@ langchain-core==1.6.2
     # via langchain-text-splitters
 langchain-protocol==0.0.19
     # via langchain-core
-langchain-text-splitters==1.1.2
+langchain-text-splitters==1.2.0
     # via -r ingest.in
 langsmith==0.12.2
     # via langchain-core
@@ -114,7 +115,7 @@ mdurl==0.1.2
     # via markdown-it-py
 msgpack==1.2.2
     # via cachecontrol
-openai==3.23.0
+openai==3.60.0
     # via -r base.in
 opentelemetry-api==1.45.0
     # via fastapi
@@ -138,7 +139,7 @@ pip-audit==2.10.1
     # via -r dev.in
 pip-requirements-parser==32.0.1
     # via pip-audit
-pip-tools==7.6.1
+pip-tools==7.7.0
     # via -r dev.in
 platformdirs==4.11.7
     # via pip-audit
@@ -162,7 +163,7 @@ pygments==2.21.0
     #   rich
 pyjwt==2.15.1
     # via -r api.in
-pymongo==4.18.2
+pymongo==4.20.2
     # via -r base.in
 pyparsing==3.3.2
     # via pip-requirements-parser
@@ -170,7 +171,7 @@ pyproject-hooks==1.2.0
     # via
     #   build
     #   pip-tools
-pytest==9.1.1
+pytest==9.2.0
     # via
     #   -r dev.in
     #   pytest-cov
@@ -196,7 +197,7 @@ requests-toolbelt==1.0.0
     # via langsmith
 rich==15.0.0
     # via pip-audit
-ruff==0.16.10
+ruff==0.17.6
     # via -r lint.in
 s3transfer==0.19.2
     # via boto3
