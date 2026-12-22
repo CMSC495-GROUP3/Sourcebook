@@ -118,7 +118,7 @@ openai==3.23.0
     # via -r base.in
 opentelemetry-api==1.45.0
     # via fastapi
-orjson==3.12.0
+orjson==3.13.0
     # via langsmith
 packageurl-python==0.17.6
     # via cyclonedx-python-lib

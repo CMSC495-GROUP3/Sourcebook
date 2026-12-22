@@ -69,7 +69,7 @@ langsmith==0.12.2
     # via langchain-core
 openai==3.23.0
     # via -r base.in
-orjson==3.12.0
+orjson==3.13.0
     # via langsmith
 packaging==26.3
     # via
